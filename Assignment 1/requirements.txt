@@ -1,0 +1,9 @@
+pymupdf
+numpy
+#opencv-python==4.11.0.86
+pandas==2.2.3
+streamlit==1.44.1
+openai
+opencv-python-headless
+python-dotenv
+scikit-image
